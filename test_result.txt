@@ -1,0 +1,5 @@
+
+Test 1 (Neutral): Neutrality 100, Sensationalism/Confidence 40
+Test 2 (Sensational): Neutrality 30, Sensationalism/Confidence 25
+Dynamic Logic Validated: true
+    
